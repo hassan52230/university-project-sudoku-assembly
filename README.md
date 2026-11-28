@@ -161,3 +161,9 @@ the font), then rebuild. You can also change the colours in the `palette` table.
 - NASM 2.x
 - Any DOS environment with VGA: DOSBox, DOSBox-X, DOSBox Staging, FreeDOS, or real hardware with
   a 186 or newer CPU
+
+## Author
+
+**Hassan Ghaffar** · GitHub: [@hassan52230](https://github.com/hassan52230)
+
+Questions, ideas or bug reports are welcome: open an issue on this repository.
