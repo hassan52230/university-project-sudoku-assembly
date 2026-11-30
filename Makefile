@@ -1,5 +1,6 @@
 # Build the game:      make
 # Regenerate data:     make data
+# Verify puzzle data:  make check
 NASM ?= nasm
 
 SUDOKU.COM: src/sudoku.asm src/font.inc src/puzzles.inc
@@ -8,6 +9,10 @@ SUDOKU.COM: src/sudoku.asm src/font.inc src/puzzles.inc
 data:
 	python3 tools/gen_font.py
 	python3 tools/gen_puzzles.py
+	python3 tools/check_puzzles.py
+
+check:
+	python3 tools/check_puzzles.py
 
 run: SUDOKU.COM
 	dosbox SUDOKU.COM
@@ -15,4 +20,4 @@ run: SUDOKU.COM
 clean:
 	rm -f SUDOKU.COM sudoku.lst
 
-.PHONY: data run clean
+.PHONY: data check run clean
